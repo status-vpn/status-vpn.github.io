@@ -1397,6 +1397,43 @@
       ],
       "faq": [],
       "uptimeStartIso": "2026-04-14T23:06:00.000Z"
+    },
+    {
+      "slug": "airlinesvpn",
+      "name": "AirlinesVPN",
+      "color": "#1976d2",
+      "logo": "AV",
+      "siteUrl": "https://airlinesvpn.com",
+      "isPartner": false,
+      "voteThreshold": 10,
+      "tagline": "VPN с личным кабинетом и Telegram-ботом",
+      "description": "AirlinesVPN предлагает подписку на срок от 7 до 365 дней. Для Windows, macOS и Android есть собственные приложения, для iOS подходят Karing, Happ и INCY. Подписка на 30 дней стоит 290 ₽.",
+      "country": "Не указана",
+      "founded": "Не указан",
+      "protocols": [
+        "VLESS Reality",
+        "Hysteria2",
+        "XHTTP"
+      ],
+      "platforms": [
+        "android",
+        "ios",
+        "windows",
+        "macos",
+        "linux",
+        "router"
+      ],
+      "pros": [
+        "3 дня бесплатно без карты",
+        "До 5 устройств на платной подписке",
+        "Оплата через СБП, Telegram Stars или USDT"
+      ],
+      "cons": [
+        "На iOS нужен сторонний клиент",
+        "Экспорт конфигурации для роутера доступен только на платных тарифах"
+      ],
+      "faq": [],
+      "uptimeStartHoursAgo": 0
     }
   ]
 }
